@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+
+        /* # -> element id */
+        /* . -> class */
+        #grandParent {
+            background-color: aquamarine;
+            height: 100px;
+            width: 100px;
+        }
+
+        #parent {
+            background-color: blueviolet;
+            height: 75px;
+            width: 75px;
+        }
+
+        #child {
+            background-color: red;
+            height: 50px;
+            width: 50px;
+        }
+    </style>
+</head>
+<body>
+    <div id="grandParent">
+        <div id="parent">
+            <div id ="child">
+
+            </div>
+        </div>
+    </div>
+</body>
+<script>
+    let grandparent = document.getElementById('grandParent')
+    let parent = document.getElementById('parent')
+    let child = document.getElementById('child')
+    
+    grandParent.addEventListener('click', function(){
+        console.log("grand Parent is clicked")
+    },true)
+
+    parent.addEventListener('click', function(){
+        console.log(" Parent is clicked")
+    })
+
+    child.addEventListener('click', function(){
+        console.log("child is clicked")
+    },true)
+</script>
+</html>
